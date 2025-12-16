@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="Images/syntexa.png" type="image/png" />
+  <title>Syntexa Solution</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="#top" aria-label="Syntexa Solutions home">
+        <img class="logo-img" src="Images/syntexa.png" alt="Syntexa Solutions logo" />
+        <span class="logo-text">Syntexa Solution</span>
+      </a>
+
+      <!-- Desktop links -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#workflows">Workflows</a>
+        <a href="#how">How it works</a>
+        <a href="#demo">Demo</a>
+      </nav>
+
+      <!-- Right side actions -->
+      <div class="nav-actions">
+        <a class="btn nav-cta" href="https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcSDbFPnLLHXXlVmVRGHhghnsvsFSLtBKTxthpQfsMkmnBDHCpKHmVPKhDwGmqhsmmzmNSVKn">Get a Demo</a>
+
+        <!-- Burger (mobile) -->
+        <button class="burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile dropdown -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#workflows">Workflows</a>
+      <a href="#how">How it works</a>
+      <a href="#demo">Demo</a>
+      <a class="btn mobile-cta" href="#demo">Get a Demo</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <div class="container hero">
+      <div class="glow" id="glow"></div>
+
+      <div class="hero-grid">
+        <div class="stagger" id="heroStagger">
+          <div class="kicker">AI automation built for real businesses</div>
+          <h1 class="h1">AI workflows that capture leads, book clients, and reduce workload.</h1>
+          <p class="sub">
+            We design end-to-end AI systems for service businesses — from 24/7 AI receptionists
+            to intake, follow-ups, scheduling, and ops automation.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn" href="#demo">Request a Free Demo</a>
+            <a class="ghost" href="#workflows">See Workflows</a>
+          </div>
+        </div>
+
+        <!-- Outcomes -->
+        <div class="panel reveal">
+          <h3>Example outcomes</h3>
+
+          <ul class="outcomes">
+            <li><strong>24/7</strong> lead capture & call handling</li>
+            <li><strong>Fewer no-shows</strong> with reminders + rescheduling</li>
+            <li><strong>Faster quotes</strong> via automated intake & routing</li>
+            <li><strong>Lower overhead</strong> by reducing repetitive tasks</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- WORKFLOWS -->
+    <section id="workflows">
+      <div class="container">
+        <h2 class="section-title reveal">Workflows we build</h2>
+        <p class="section-sub reveal">
+          Modular AI systems designed around your real process.
+        </p>
+
+        <div class="cards">
+          <div class="card reveal">
+            <h4>AI Receptionist</h4>
+            <p>Answers calls & chats, qualifies leads, books appointments 24/7.</p>
+          </div>
+          <div class="card reveal">
+            <h4>AI Intake & Quoting</h4>
+            <p>Collects details, photos, budgets, and routes them automatically.</p>
+          </div>
+          <div class="card reveal">
+            <h4>Follow-Ups & Reminders</h4>
+            <p>Automates confirmations, reminders, and reschedules.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how">
+      <div class="container">
+        <h2 class="section-title reveal">How it works</h2>
+        <p class="section-sub reveal">
+          A simple, proven process.
+        </p>
+
+        <div class="steps">
+          <div class="step reveal">
+            <div class="badge">1</div>
+            <h4>Map your workflow</h4>
+            <p>Identify bottlenecks and missed opportunities.</p>
+          </div>
+          <div class="step reveal">
+            <div class="badge">2</div>
+            <h4>Build your AI system</h4>
+            <p>Custom automation tailored to your business.</p>
+          </div>
+          <div class="step reveal">
+            <div class="badge">3</div>
+            <h4>Launch & optimize</h4>
+            <p>Deploy and continuously improve performance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO -->
+    <section id="demo">
+      <div class="container">
+        <div class="cta reveal">
+          <div>
+            <h2 class="section-title">Want a FREE 10-minute demo?</h2>
+            <p>We’ll show a workflow built for your business.</p>
+          </div>
+          <a class="btn" href="mailto:syntexasolution@gmail.com?subject=Free%2010-minute%20AI%20Demo&body=Hi%20Syntexa%20Solutions,%0D%0A%0D%0AI’m%20interested%20in%20a%20free%2010-minute%20demo.%0D%0A%0D%0AThanks!">Email Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        © <span id="year"></span> syntexasolution.com
+      </div>
+    </footer>
+  </main>
+
+  <!-- JS -->
+  <script src="main.js"></script>
+</body>
+</html>
